@@ -1,5 +1,4 @@
 import { APP_BROADCAST_CHANNEL } from "@/common/Constant";
-import { insertEmojiVectors } from "./emoji";
 
 const SEVENTV_EXTENSION_EVENT = "seventv:extension-presence";
 const SEVENTV_EXTENSION_LEGACY = "legacy";
@@ -39,11 +38,6 @@ const inject = () => {
 	}
 
 	(document.head || document.documentElement).appendChild(script);
-
-	// Insert emojis
-	setTimeout(() => {
-		insertEmojiVectors();
-	}, 1e3);
 };
 
 (() => {
